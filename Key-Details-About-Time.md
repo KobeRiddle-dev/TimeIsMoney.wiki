@@ -1,0 +1,13 @@
+- Time is your key  resource
+  - You will always be able to see your time visible in the corner. This time is ALWAYS ticking down, no matter if you are in a match or outside of one. 
+    - Will cause the player to sometimes have to rush to buy things that are set at certain “time prices” once they reach certain amounts
+    - While in a match, player can see the opponents time too. 
+      - Will cause player to sympathize or dislike some characters based on their story and their time. 
+        - An opponent that has years and years left, is just gambling for fun while YOU are out here struggling and hustling just to get by, they laugh in your face
+        - An opponent that has a few hour left, down to their last games. Maybe the player could lose on purpose, allowing two very small branching story lines following this npc. 
+  - Losing a match shouldn’t be massively detrimental in itself
+    - Maybe have options on betting before or during card play
+      - Maybe if one bets, their opponents gets some small advantage
+  - Winning a match shouldn’t be massively helpful, just helpful enough to trade for upgrades
+    - Black market dealer that sells cards for time sticks a crude needle like machine into your wrist that sucks the time out of you in exchange?
+- Each day will allow a few games, one-three story beats, and a chance to buy new cards that sometimes have different prices from day to day (“sorry, the prices aren’t great today. But I’ve gotta eat too.” )
