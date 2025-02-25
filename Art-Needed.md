@@ -1,4 +1,5 @@
 ## Style ballpark:
+[Art Style Guide]
 **2D and 3D, stylized, dark dystopia, dark art deco, baroque horror, dystopian noir, surreal decay.**
 [CloverPit - Official Announcement Trailer](https://www.youtube.com/watch?v=CxkE_3NcMaM)
 
